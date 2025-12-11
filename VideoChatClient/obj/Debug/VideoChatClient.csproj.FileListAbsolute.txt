@@ -1,0 +1,7 @@
+C:\Users\nazlı\Desktop\PROJE\VideoChatClient\bin\Debug\VideoChatClient.exe.config
+C:\Users\nazlı\Desktop\PROJE\VideoChatClient\bin\Debug\VideoChatClient.exe
+C:\Users\nazlı\Desktop\PROJE\VideoChatClient\bin\Debug\VideoChatClient.pdb
+C:\Users\nazlı\Desktop\PROJE\VideoChatClient\obj\Debug\VideoChatClient.csproj.AssemblyReference.cache
+C:\Users\nazlı\Desktop\PROJE\VideoChatClient\obj\Debug\VideoChatClient.csproj.CoreCompileInputs.cache
+C:\Users\nazlı\Desktop\PROJE\VideoChatClient\obj\Debug\VideoChatClient.exe
+C:\Users\nazlı\Desktop\PROJE\VideoChatClient\obj\Debug\VideoChatClient.pdb
